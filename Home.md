@@ -10,7 +10,7 @@ cd [folder_name]
 git init
 ```
 
-**Added all necessary files to git**
+**Add all necessary files to git**
 ```
 git add .
 ```
