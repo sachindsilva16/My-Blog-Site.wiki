@@ -20,7 +20,7 @@ git add .
 git commit -m ['commit_your_message_here']
 ```
 
-**Push your commits the remote repo**
+**Push your all commits to the remote repository**
 ```
 git push -u origin main
 ```
